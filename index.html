@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Задачи</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>Задачи</h1>
+      <p id="summary" class="summary" aria-live="polite"></p>
+    </header>
+
+    <form id="addForm" class="add" autocomplete="off">
+      <input id="newTask" type="text" placeholder="Что нужно сделать?" maxlength="200" aria-label="Новая задача" required>
+      <button type="submit" class="primary">Добавить</button>
+    </form>
+
+    <nav class="filters" id="filters" aria-label="Фильтры">
+      <button data-filter="all" class="on">Все</button>
+      <button data-filter="active">Активные</button>
+      <button data-filter="done">Выполненные</button>
+    </nav>
+
+    <ul id="list" class="list"></ul>
+    <p id="empty" class="empty" hidden></p>
+
+    <footer>
+      <button id="clearDone" class="link" type="button">Удалить выполненные</button>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
